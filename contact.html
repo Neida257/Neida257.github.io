@@ -128,34 +128,70 @@
               <h3>Get In Touch</h3>
               <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-                <div class="row gy-4">
-
+              <form id="ld11-contact-form" novalidate>
+                <div class="row g-3">
                   <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                    <label for="ld11-vardas" class="form-label">Vardas</label>
+                    <input id="ld11-vardas" name="vardas" type="text"
+                           class="form-control" autocomplete="given-name" required>
                   </div>
-
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+              
+                  <div class="col-md-6">
+                    <label for="ld11-pavarde" class="form-label">Pavardė</label>
+                    <input id="ld11-pavarde" name="pavarde" type="text"
+                           class="form-control" autocomplete="family-name" required>
                   </div>
-
+              
+                  <div class="col-md-6">
+                    <label for="ld11-pastas" class="form-label">El. paštas</label>
+                    <input id="ld11-pastas" name="pastas" type="email"
+                           class="form-control" autocomplete="email" required>
+                  </div>
+              
+                  <div class="col-md-6">
+                    <label for="ld11-telefonas" class="form-label">Telefono numeris</label>
+                    <input id="ld11-telefonas" name="telefonas" type="tel"
+                           class="form-control" inputmode="numeric" autocomplete="tel"
+                           placeholder="+370 6xx xxxxx" required>
+                  </div>
+              
                   <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                    <label for="ld11-adresas" class="form-label">Adresas</label>
+                    <input id="ld11-adresas" name="adresas" type="text"
+                           class="form-control" autocomplete="street-address" required>
                   </div>
-
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                  </div>
-
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                    <button type="submit" class="btn">Send Message</button>
-                  </div>
-
                 </div>
+              
+                <fieldset class="mt-4">
+                  <legend class="h5">Įvertink svetainę nuo 1 iki 10</legend>
+              
+                  <div class="row g-3">
+                    <div class="col-md-4">
+                      <label for="ld11-dizainas" class="form-label">Kaip vertini dizainą?</label>
+                      <input id="ld11-dizainas" name="dizainas" type="number"
+                             class="form-control" min="1" max="10" step="1" required>
+                    </div>
+              
+                    <div class="col-md-4">
+                      <label for="ld11-navigacija" class="form-label">Ar lengva naršyti?</label>
+                      <input id="ld11-navigacija" name="navigacija" type="number"
+                             class="form-control" min="1" max="10" step="1" required>
+                    </div>
+              
+                    <div class="col-md-4">
+                      <label for="ld11-turinys" class="form-label">Ar turinys aiškus?</label>
+                      <input id="ld11-turinys" name="turinys" type="number"
+                             class="form-control" min="1" max="10" step="1" required>
+                    </div>
+                  </div>
+                </fieldset>
+              
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                  <button type="submit" class="btn btn-primary" disabled>Siųsti</button>
+                  <button type="reset" class="btn btn-outline-light">Išvalyti</button>
+                </div>
+              
+                <div id="ld11-rezultatas" class="ld11-rezultatas" aria-live="polite" hidden></div>
               </form>
 
             </div>
@@ -212,6 +248,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script> 
 
 </body>
 

@@ -470,3 +470,40 @@ body *:not(i) {
     transform: rotate(45deg);
   }
 }
+/* LD11: kontaktų forma */
+#ld11-contact-form .form-control.ld11-netinkamas {
+  border-color: #ff8a95;
+}
+
+#ld11-contact-form .ld11-klaida:not([hidden]) {
+  display: block;
+  margin-top: 5px;
+  color: #ff9ba5;
+}
+
+#ld11-contact-form button:disabled {
+  opacity: 0.45;
+}
+
+.ld11-rezultatas {
+  margin-top: 24px;
+  padding: 18px;
+  background: #1b2b35;
+  border: 1px solid #355160;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.ld11-rezultatas h3 {
+  font-size: 1.15rem;
+}
+
+.ld11-rezultatas p {
+  margin-bottom: 6px;
+}
+
+.ld11-rezultatas strong {
+  display: block;
+  margin-top: 12px;
+  color: #8fd7ff;
+}
